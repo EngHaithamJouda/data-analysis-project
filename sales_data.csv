@@ -1,0 +1,9 @@
+order_id,product,price,quantity,customer
+1,Phone,500,1,A
+2,Laptop,1200,1,B
+3,Phone,500,2,C
+4,Headphones,100,3,A
+5,Laptop,1200,1,D
+6,Mouse,50,4,B
+7,Keyboard,80,2,E
+8,Phone,500,1,F
